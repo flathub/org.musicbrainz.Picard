@@ -161,8 +161,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://github.com/metabrainz/picard/releases/download/release-3.0.5/picard-3.0.5.tar.gz",
-                    "sha256": "6f60791c1838621b502d2134ebc92c1b1365827408ef256ad9ea4af08cb7ebd1",
+                    "url": "https://github.com/metabrainz/picard/releases/download/release-3.0.6/picard-3.0.6.tar.gz",
+                    "sha256": "318f0d11688bb6ab5295f1c4f787b0a08bd7efa9b2d609886d0a6091551bd48c",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 3633,
