@@ -102,8 +102,8 @@
             "sources": [
                 {
                     "type": "file",
-                    "url": "https://files.pythonhosted.org/packages/76/b8/c0b780928e2fb1c87e9e375818c6f121da2398b071012d1747be300b83f4/pyyaml-6.0.4.tar.gz",
-                    "sha256": "e24bf71af8a432d7808fabff134d38dfe16d3cbb41f2873bb4b1e42422de0a1a",
+                    "url": "https://files.pythonhosted.org/packages/e8/84/61687654a726c5a28b92f74c70745ee9bf769167e0222135399fe183abbe/pyyaml-6.0.5.tar.gz",
+                    "sha256": "0a4ff1cc504d5eb9d6b29df2b701379809d9a98a6d30c09a0ae135feb9b3b5f4",
                     "x-checker-data": {
                         "type": "pypi",
                         "name": "PyYAML"
@@ -264,8 +264,8 @@
                     "sources": [
                         {
                             "type": "archive",
-                            "url": "https://github.com/libgit2/libgit2/archive/v1.9.7.tar.gz",
-                            "sha256": "1a4fbe7589e814777ae76b64734ad80f4ecad22cd33a22682a2aaea4ae5375e7",
+                            "url": "https://github.com/libgit2/libgit2/archive/v1.9.8.tar.gz",
+                            "sha256": "392a850a06ae1810364c0bbdf0c7c25c969a0b9191455a44c256b8c65d4fa4ff",
                             "x-checker-data": {
                                 "type": "anitya",
                                 "project-id": 1627,
