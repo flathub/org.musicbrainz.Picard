@@ -31,8 +31,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://files.pythonhosted.org/packages/03/da/164fe6759acbd04c4523a9471c4d11f4b3c744182cb7bbd87faf249ce172/pyqt6_sip-13.13.1.tar.gz",
-                    "sha256": "83c3c9cb93b6c631af7048084fb0f234b610a01edbf9b2b44c4ee4bda4197efe",
+                    "url": "https://files.pythonhosted.org/packages/b3/7d/a0793b5d2c3554f2b746c8d48af9eefe8fcb97ed5f6c77f9aa66073eb601/pyqt6_sip-13.13.2.tar.gz",
+                    "sha256": "a71f0dee08c8a89399bb7c1573de04a54a8c72eeef14cc21385b8a3c11976efa",
                     "x-checker-data": {
                         "type": "pypi",
                         "name": "pyqt6-sip"
@@ -52,8 +52,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://files.pythonhosted.org/packages/b3/e7/f80f910dc39d8f87fd567ac22bc0921ed1c8950c4e898c2f6b3868f2c4c9/pyqt_builder-1.21.0.tar.gz",
-                    "sha256": "673efa27237a81ffefc7d9a6419565600a129b4f4cf4d358c89a348b39b3a454",
+                    "url": "https://files.pythonhosted.org/packages/41/8a/7422250da3d670b11063823f830a97cbce388a2f43b741c99d56e007df02/pyqt_builder-1.22.0.tar.gz",
+                    "sha256": "7d1ca8bfa4f95460ff13f4e663efa78d35da3737aef67ba5fd051975d3fdb0f4",
                     "x-checker-data": {
                         "type": "pypi",
                         "name": "pyqt-builder"

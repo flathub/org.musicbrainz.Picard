@@ -17,8 +17,8 @@
         },
         {
             "type": "file",
-            "url": "https://files.pythonhosted.org/packages/e2/d9/6069bdd7be065166ce0b24f386b1f056a97aa39b4d4261fcd91ebe31f308/sip-6.17.3-py3-none-any.whl",
-            "sha256": "6a29643f93415c21c6175c7fda86034fdc215736bea283eea3dc732eb036efe4",
+            "url": "https://files.pythonhosted.org/packages/01/df/449e77be3d2fca4bd12a8ec3453bdfe6871e7cc63e118762c837cc501ea0/sip-6.17.4-py3-none-any.whl",
+            "sha256": "10abada6fa19d540e391e89c0368945882fb7b4d0d963bbf09ac22c11dae1357",
             "x-checker-data": {
                 "type": "pypi",
                 "name": "sip",
