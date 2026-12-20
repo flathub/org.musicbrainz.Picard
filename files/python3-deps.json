@@ -193,8 +193,8 @@
             "sources": [
                 {
                     "type": "file",
-                    "url": "https://files.pythonhosted.org/packages/6a/13/f61226355815c93a2aad4f70b0d5a4df54d043a963bc51e81146623424c2/pygit2-1.21.0.tar.gz",
-                    "sha256": "1e987fbef899d1bf12aecc10b33acc917d60266ca114428dfc260df4451a555f",
+                    "url": "https://files.pythonhosted.org/packages/bc/98/7bdc6cb5417cd3a0781140d8284d10ac5d81a74733e0df0e1f4db8866eb1/pygit2-1.21.1.tar.gz",
+                    "sha256": "b83b81c05b2aa9552ed0a8d5a5d1c23f6e5526c2cae1478846718bd1fa35433a",
                     "x-checker-data": {
                         "type": "pypi",
                         "name": "pygit2"
@@ -264,8 +264,8 @@
                     "sources": [
                         {
                             "type": "archive",
-                            "url": "https://github.com/libgit2/libgit2/archive/v1.9.8.tar.gz",
-                            "sha256": "392a850a06ae1810364c0bbdf0c7c25c969a0b9191455a44c256b8c65d4fa4ff",
+                            "url": "https://github.com/libgit2/libgit2/archive/v2.0.0.tar.gz",
+                            "sha256": "8abf4c52a1494031a50ba2e9627027dee21a0c8b146b83b4c913eec21d9782f5",
                             "x-checker-data": {
                                 "type": "anitya",
                                 "project-id": 1627,
