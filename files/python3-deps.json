@@ -57,11 +57,12 @@
             "sources": [
                 {
                     "type": "file",
-                    "url": "https://files.pythonhosted.org/packages/ed/99/6a502f20c4253e1b5cc8f87146995f6df41bd9d699aa36da79d35d880c75/discid-1.5.0.tar.gz",
-                    "sha256": "7009064afec47220f9818f9e66ede1e506e175b24fb46fe481230337bc9476a4",
+                    "url": "https://files.pythonhosted.org/packages/37/4e/7cbccc5cc7fc116d6e0762c03d12d2ba072d409dba0a5c0ea52cb14d4b56/discid-1.5.0-py3-none-any.whl",
+                    "sha256": "4215d77ae6a7794a4eff309b741053d7c55d6f93dacc4a76ffbe4ccba051c7f9",
                     "x-checker-data": {
                         "type": "pypi",
-                        "name": "discid"
+                        "name": "discid",
+                        "packagetype": "bdist_wheel"
                     }
                 }
             ],
